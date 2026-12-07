@@ -6,6 +6,8 @@ Dashboard zur Verwaltung von Ladeinfrastruktur für Elektrofahrzeuge. Portfolio-
 
 **Live-Demo:** [charge-hub-one.vercel.app/de](https://charge-hub-one.vercel.app/de) — Zugangsdaten siehe [Login](#login) unten.
 
+**Fallstudie:** [aghirculesei.de/de/case-study/charge-hub](https://aghirculesei.de/de/case-study/charge-hub/) — Problem, Architekturentscheidungen und Ergebnisse, in meinem Portfolio.
+
 | Dashboard                                                        | Stationen (Karte + Liste)                                                              |
 | ---------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | ![Dashboard mit KPIs und Trends](docs/screenshots/dashboard.png) | ![Stationssuche mit synchronisierter Karte und Tabelle](docs/screenshots/stations.png) |
