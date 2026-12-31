@@ -6,7 +6,7 @@ minimumReleaseAgeExclude:
   - vuetify@3.13.2
 overrides:
   'cross-spawn@>=7.0.0 <7.1.1': ^7.1.1
-  glob: ^14.0.7
+  'glob@<15.0.5': ^15.0.5
   'minimatch@<11.0.25': ^11.0.25
   'tar@<8.1.9': ^8.1.9
   'ws@>=8.0.0 <8.23.0': ^8.23.1
